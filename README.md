@@ -9,6 +9,10 @@ powered by a stacked ensemble of three models and served through a clean, respon
 
 <br/>
 
+### [🌐 Try the Live App →](https://heartfailure-risk-prediction.netlify.app/)
+
+<br/>
+
 <img src="docs/screenshots/home.png" alt="CardioTrack home screen" width="900"/>
 
 </div>
@@ -24,6 +28,7 @@ powered by a stacked ensemble of three models and served through a clean, respon
 | **Input** | 12 clinical parameters (labs, vitals, comorbidities, follow-up period) |
 | **Output** | `High Risk` / `Low Risk` label plus the model's predicted probability |
 | **Stack** | React · TypeScript · Tailwind CSS → Flask REST API → scikit-learn |
+| **Live Demo** | [heartfailure-risk-prediction.netlify.app](https://heartfailure-risk-prediction.netlify.app/) |
 
 <br/>
 
